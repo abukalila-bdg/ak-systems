@@ -1,0 +1,15 @@
+{
+  "name": "PT. Dummy 1",
+  "contractStart": "2025-07-01",
+  "contractEnd": "2025-08-31",
+  "billingDate": "2025-07-01",
+  "dueDate": "2025-07-05",
+  "id": "1764218298035",
+  "createdAt": "2025-11-27T04:38:18.035Z",
+  "ownerName": "Reza",
+  "contractRate": "100000000",
+  "description": "PT Dummy 1 adalah perusahaan jasa dan perdagangan umum yang menyediakan solusi bisnis terintegrasi untuk kebutuhan korporasi dan UMKM. Berlokasi di Jakarta, perusahaan ini berfokus pada layanan pengadaan barang, manajemen operasional, serta dukungan proyek yang efisien dan profesional. Dengan tim yang kompeten dan proses kerja yang terstandar, PT Dummy 1 berkomitmen memberikan pelayanan cepat, transparan, dan dapat diandalkan untuk mendukung kelancaran operasional para klien.",
+  "email": "reza@gmail.com",
+  "mobileNumber": "085566778899",
+  "updatedAt": "2025-11-27T04:57:59.511Z"
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "name": "PT. Dummy 1",
+    "contractStart": "2025-07-01",
+    "contractEnd": "2025-08-31",
+    "billingDate": "2025-07-01",
+    "dueDate": "2025-07-05",
+    "id": "1764218298035",
+    "createdAt": "2025-11-27T04:38:18.035Z",
+    "ownerName": "Reza",
+    "contractRate": "100000000",
+    "email": "reza@gmail.com",
+    "mobileNumber": "085566778899",
+    "updatedAt": "2025-11-27T04:57:59.511Z"
+  },
+  {
+    "name": "PT. Bangun Bandung Jaya",
+    "contractStart": "2025-12-01",
+    "contractEnd": "2026-02-28",
+    "billingDate": "2025-12-01",
+    "dueDate": "2025-12-05",
+    "id": "1764218504868",
+    "createdAt": "2025-11-27T04:41:44.868Z",
+    "ownerName": "Sumitro",
+    "contractRate": "5000000",
+    "email": "sumitro@gmail.com",
+    "mobileNumber": "08111122334455",
+    "updatedAt": "2025-11-27T04:55:39.011Z"
+  },
+  {
+    "name": "PT. Visual Tama",
+    "ownerName": "Andi Pratama",
+    "email": "andi.pratama@gmail.com",
+    "mobileNumber": "081234567890",
+    "contractStart": "2025-10-01",
+    "contractEnd": "2026-03-31",
+    "contractRate": "50000000",
+    "billingDate": "2025-12-01",
+    "dueDate": "2025-12-05",
+    "id": "1764219620917",
+    "createdAt": "2025-11-27T05:00:20.917Z",
+    "updatedAt": "2025-11-27T05:00:20.917Z"
+  }
+]

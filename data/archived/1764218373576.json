@@ -1,0 +1,16 @@
+{
+  "name": "PT. Dummy 2",
+  "contractStart": "2025-11-01",
+  "contractEnd": "2026-01-31",
+  "billingDate": "2025-12-01",
+  "dueDate": "2025-12-05",
+  "id": "1764218373576",
+  "createdAt": "2025-11-27T04:39:33.576Z",
+  "ownerName": "Djoko",
+  "contractRate": "18000000",
+  "description": "PT Dummy 2 adalah perusahaan jasa dan perdagangan umum yang menyediakan solusi bisnis terintegrasi untuk kebutuhan korporasi dan UMKM. Berlokasi di Jakarta, perusahaan ini berfokus pada layanan pengadaan barang, manajemen operasional, serta dukungan proyek yang efisien dan profesional. Dengan tim yang kompeten dan proses kerja yang terstandar, PT Dummy 2 berkomitmen memberikan pelayanan cepat, transparan, dan dapat diandalkan untuk mendukung kelancaran operasional para klien.",
+  "email": "djoko@gmail.com",
+  "mobileNumber": "08111122334455",
+  "updatedAt": "2025-11-27T04:57:09.397Z",
+  "archivedAt": "2025-11-27T05:00:37.277Z"
+}
